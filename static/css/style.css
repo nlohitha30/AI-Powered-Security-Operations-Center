@@ -1,0 +1,340 @@
+/* -----------------------------------
+   AI Powered SOC Dashboard Styling
+----------------------------------- */
+
+
+/* General Page */
+
+body {
+
+    font-family: 'Segoe UI', Arial, sans-serif;
+
+    background-color: #0b1220;
+
+    color: white;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+
+
+/* Navbar */
+
+.navbar {
+
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.4);
+
+}
+
+
+
+.navbar-brand {
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+}
+
+
+
+/* Cards */
+
+.card {
+
+    border-radius: 15px;
+
+    border: none;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+
+}
+
+
+
+.card:hover {
+
+    transform: translateY(-5px);
+
+    transition: 0.3s;
+
+}
+
+
+
+/* Dashboard Cards */
+
+.dashboard-card {
+
+    padding: 20px;
+
+    text-align: center;
+
+}
+
+
+
+.dashboard-card h2 {
+
+    font-size: 35px;
+
+    font-weight: bold;
+
+}
+
+
+
+/* Login/Register Card */
+
+.login-card {
+
+    margin-top: 80px;
+
+    border-radius: 20px;
+
+}
+
+
+
+.login-card .card-header {
+
+    background: linear-gradient(
+        90deg,
+        #0066ff,
+        #00c6ff
+    );
+
+}
+
+
+
+/* Buttons */
+
+.btn {
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+}
+
+
+
+.btn-primary {
+
+    background-color: #0066ff;
+
+    border: none;
+
+}
+
+
+
+.btn-primary:hover {
+
+    background-color: #004ecc;
+
+}
+
+
+
+/* Forms */
+
+.form-control {
+
+    border-radius: 8px;
+
+    padding: 10px;
+
+}
+
+
+
+.form-control:focus {
+
+    border-color: #0066ff;
+
+    box-shadow: 0 0 8px rgba(0,102,255,0.5);
+
+}
+
+
+
+/* Tables */
+
+.table {
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+}
+
+
+
+.table th {
+
+    background-color: #0066ff;
+
+    color: white;
+
+}
+
+
+
+.table td {
+
+    vertical-align: middle;
+
+}
+
+
+
+/* Alert Box */
+
+.alert {
+
+    border-radius: 10px;
+
+}
+
+
+
+/* Dashboard Statistics */
+
+.stat-card {
+
+    padding: 20px;
+
+    color: white;
+
+    text-align: center;
+
+}
+
+
+
+.total-card {
+
+    background: linear-gradient(
+        135deg,
+        #0066ff,
+        #00c6ff
+    );
+
+}
+
+
+
+.critical-card {
+
+    background: #dc3545;
+
+}
+
+
+
+.high-card {
+
+    background: #fd7e14;
+
+}
+
+
+
+.medium-card {
+
+    background: #ffc107;
+
+    color: black;
+
+}
+
+
+
+.low-card {
+
+    background: #198754;
+
+}
+
+
+
+/* Chart Image */
+
+.chart-container {
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+}
+
+
+
+.chart-container img {
+
+    width:100%;
+
+    max-height:400px;
+
+}
+
+
+
+/* Upload Section */
+
+.upload-box {
+
+    background:white;
+
+    color:black;
+
+    padding:25px;
+
+    border-radius:15px;
+
+}
+
+
+
+/* Footer */
+
+.footer {
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:40px;
+
+    color:#aaa;
+
+}
+
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+
+    .card {
+
+        margin-bottom:20px;
+
+    }
+
+
+    .navbar-brand {
+
+        font-size:18px;
+
+    }
+
+}

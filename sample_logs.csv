@@ -1,0 +1,5 @@
+Timestamp,IP Address,Event,Severity
+2026-07-26 09:30,192.168.1.10,Failed Login,High
+2026-07-26 09:45,192.168.1.15,Port Scan,Medium
+2026-07-26 10:10,192.168.1.25,Malware Detected,Critical
+2026-07-26 10:30,192.168.1.40,Normal Login,Low

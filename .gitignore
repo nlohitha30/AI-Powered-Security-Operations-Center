@@ -1,0 +1,18 @@
+# Python virtual environment
+venv/
+
+# Database
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded files
+uploads/
+
+# Generated charts
+static/charts/
+
+# Environment files
+.env
